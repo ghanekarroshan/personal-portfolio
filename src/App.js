@@ -168,7 +168,7 @@ function App() {
               className="text-center md:text-left mb-4 md:mb-0"
             >
               <p className="text-gray-400">
-                © 2024 Your Name. All rights reserved.
+                © 2024 Roshan Ghanekar. All rights reserved.
               </p>
             </motion.div>
             

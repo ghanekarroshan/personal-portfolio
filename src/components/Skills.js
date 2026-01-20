@@ -158,7 +158,7 @@ const Skills = () => {
             Currently Learning
           </h3>
           <div className="flex flex-wrap justify-center gap-4">
-            {['Machine Learning', 'GraphQL', 'Web3', 'Rust', 'Kubernetes'].map((tech, index) => (
+            {['Kali Liunx', 'Networking', '.NET'].map((tech, index) => (
               <motion.span
                 key={tech}
                 initial={{ opacity: 0, scale: 0 }}

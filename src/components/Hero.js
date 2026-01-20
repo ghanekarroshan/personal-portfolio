@@ -18,7 +18,7 @@ const Hero = () => {
       // Set the file path (file should be in the public folder)
       link.href = "/ROSHAN JAYESH GHANEKAR Resume (1).pdf";
       // Set the download attribute with a clean filename
-      link.download = "Roshan_Jayesh_Ghanekar_Resume.pdf";
+      link.download = "roshanghanekarResume[370729].pdf";
       // Append to body, trigger click, and remove
       document.body.appendChild(link);
       link.click();

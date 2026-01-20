@@ -23,13 +23,13 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: 'E-Commerce Platform',
-      description: 'A complete online shopping platform with product catalog, shopping cart, secure payment processing, order management, and admin dashboard.',
+      title: 'Car Rental Booking System',
+      description: 'A car rental booking system with user authentication, car listing, booking management, and payment integration.',
       image: '/api/placeholder/400/250',
       category: 'fullstack',
-      technologies: ['React', 'Node.js', 'MongoDB', 'Stripe'],
+      technologies: ['HTML', 'CSS', 'Javascript', 'python'],
       liveUrl: '#',
-      githubUrl: '#',
+      githubUrl: 'https://github.com/ghanekarroshan/car-rental-system.git',
       featured: true,
       icon: Globe
     },
@@ -40,36 +40,12 @@ const Projects = () => {
       image: '/api/placeholder/400/250',
       category: 'web',
       technologies: ['Html', 'Css', 'JavaScript', 'Python', 'MongoDB', 'Flask'],
-      liveUrl: 'https://secure-file-sharing-encryption.vercel.app/',
+      liveUrl: 'https://secure-file-sharing-v1sl.onrender.com',
       githubUrl: 'https://github.com/ghanekarroshan/secure-file-sharing-using-encryption-and-decryption-method',
       featured: true,
       icon: Code
     },
-    {
-      id: 3,
-      title: 'Food Ordering App',
-      description: 'A comprehensive food delivery mobile application with restaurant listings, order tracking, payment integration, and real-time delivery updates.',
-      image: '/api/placeholder/400/250',
-      category: 'mobile',
-      technologies: ['Java', 'Xml', 'Firebase', 'Android Studio'],
-      liveUrl: '#',
-      githubUrl: '#',
-      featured: false,
-      icon: Smartphone
-    },
-   
-    {
-      id: 4,
-      title: 'Weather Forecast App',
-      description: 'A feature-rich weather application with 7-day forecasts, hourly predictions, weather alerts, and location-based weather information.',
-      image: '/api/placeholder/400/250',
-      category: 'mobile',
-      technologies: ['React Native', 'OpenWeather API', 'Redux', 'AsyncStorage'],
-      liveUrl: '#',
-      githubUrl: '#',
-      featured: false,
-      icon: Smartphone
-    }
+    
   ];
 
   const filteredProjects = projects.filter(project => 
